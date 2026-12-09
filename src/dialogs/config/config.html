@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Outlook on the web account</title>
+    <link rel="stylesheet" href="../shared/dialog.css" />
+    <script type="module" src="config.mjs"></script>
+  </head>
+  <body>
+    <h2>Outlook on the web account</h2>
+
+    <dl>
+      <dt>Signed in as</dt><dd id="email">…</dd>
+      <dt>Address</dt><dd id="owa-url">…</dd>
+      <dt>Sign-in</dt><dd id="status">…</dd>
+    </dl>
+
+    <div class="field">
+      <label for="account-name">Account name</label>
+      <input id="account-name" type="text" />
+    </div>
+
+    <label class="check">
+      <input id="gal" type="checkbox" />
+      Search the organisation directory (Global Address List)
+    </label>
+    <div class="field">
+      <label for="gal-name">Directory name</label>
+      <input id="gal-name" type="text" />
+      <span class="hint">Shown in the address book and when addressing mail. Empty: your organisation's domain.</span>
+    </div>
+
+    <div id="info" class="note info"></div>
+    <div id="error" class="note error"></div>
+
+    <div class="actions">
+      <button id="btn-sign-in" class="secondary">Sign in again</button>
+      <button id="btn-close" class="secondary">Close</button>
+      <button id="btn-save" class="primary">Save</button>
+    </div>
+  </body>
+</html>

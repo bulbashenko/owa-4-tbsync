@@ -1,0 +1,74 @@
+:root {
+  --bg: #fff;
+  --text: #222;
+  --text-2: #555;
+  --text-3: #777;
+  --border: #ccc;
+  --accent: #2a7fd4;
+  --accent-hover: #1a6fc4;
+  --btn-2: #e5e5e7;
+  --ok-bg: #e3f4ea;
+  --ok-text: #1d5c3a;
+  --error-bg: #ffe0e0;
+  --error-accent: #c43b3b;
+  --error-text: #7a2222;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1f21;
+    --text: #e8e9eb;
+    --text-2: #b3b5ba;
+    --text-3: #9498a0;
+    --border: #4a4d52;
+    --accent: #5fa6e8;
+    --accent-hover: #7ab5ec;
+    --btn-2: #3a3c40;
+    --ok-bg: #1f3a2b;
+    --ok-text: #a8e0c0;
+    --error-bg: #3f1f1f;
+    --error-accent: #e66a6a;
+    --error-text: #f3a5a5;
+  }
+}
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--bg);
+  margin: 0;
+  padding: 20px 24px;
+}
+h2 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+p { line-height: 1.5; margin: 0 0 10px; color: var(--text-2); }
+ol { margin: 0 0 14px; padding-left: 20px; color: var(--text-2); line-height: 1.5; }
+.field { display: flex; flex-direction: column; margin-bottom: 12px; }
+.field label {
+  font-size: 11px; color: var(--text-2); text-transform: uppercase;
+  letter-spacing: .04em; margin-bottom: 4px;
+}
+.field input, .field select {
+  padding: 5px 8px; border: 1px solid var(--border); border-radius: 4px;
+  font-size: 13px; background: var(--bg); color: var(--text);
+}
+.field .hint { font-size: 11px; color: var(--text-3); margin-top: 4px; }
+.check { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0 0 14px; }
+dt { color: var(--text-2); }
+dd { margin: 0; }
+.actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+button {
+  padding: 6px 14px; border: none; border-radius: 4px; cursor: pointer; font-size: 13px;
+}
+button.primary { background: var(--accent); color: #fff; }
+button.primary:hover { background: var(--accent-hover); }
+button.secondary { background: var(--btn-2); color: var(--text); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.note {
+  margin-top: 10px; padding: 8px 12px; border-radius: 3px; font-size: 12px; display: none;
+}
+.note.visible { display: block; }
+.note.info { background: var(--ok-bg); color: var(--ok-text); }
+.note.error {
+  background: var(--error-bg); color: var(--error-text);
+  border-left: 3px solid var(--error-accent);
+}

@@ -1,0 +1,19 @@
+{
+  "name": "owa-4-tbsync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Outlook on the web (OWA) provider for TbSync.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/unit/*.test.mjs && node test/smoke/provider.smoke.mjs",
+    "test:unit": "node --test test/unit/*.test.mjs",
+    "test:smoke": "node test/smoke/provider.smoke.mjs",
+    "build": "node scripts/build.mjs",
+    "vendor": "scripts/vendor.sh",
+    "vendor:check": "scripts/vendor.sh --check"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MPL-2.0"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Add an Outlook on the web account</title>
+    <link rel="stylesheet" href="../shared/dialog.css" />
+    <script type="module" src="setup.mjs"></script>
+  </head>
+  <body>
+    <h2>Add an Outlook on the web account</h2>
+    <p>
+      This account signs in the way you sign in to webmail, so it works even
+      where your organisation blocks third-party apps.
+    </p>
+    <ol>
+      <li>Click <b>Sign in</b>. Outlook on the web opens in a Thunderbird tab.</li>
+      <li>Sign in as usual and wait until your mailbox has loaded.</li>
+      <li>Come back here. The account is added on its own.</li>
+    </ol>
+    <p>Keep that Outlook tab open: it keeps the sign-in fresh.</p>
+
+    <div class="field">
+      <label for="account-name">Account name (optional)</label>
+      <input id="account-name" type="text" placeholder="Your email address is used if empty" />
+    </div>
+    <div class="field">
+      <label for="owa-url">Outlook on the web address</label>
+      <select id="owa-url">
+        <option value="https://outlook.office.com">outlook.office.com (Microsoft 365)</option>
+        <option value="https://outlook.cloud.microsoft">outlook.cloud.microsoft</option>
+        <option value="https://outlook.office365.com">outlook.office365.com</option>
+      </select>
+      <span class="hint">Pick the address you use for webmail in the browser.</span>
+    </div>
+
+    <div id="info" class="note info"></div>
+    <div id="error" class="note error"></div>
+
+    <div class="actions">
+      <button id="btn-cancel" class="secondary">Cancel</button>
+      <button id="btn-sign-in" class="primary">Sign in</button>
+    </div>
+  </body>
+</html>

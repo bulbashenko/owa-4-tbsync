@@ -1,0 +1,130 @@
+{
+  "manifest_version": 2,
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "owa4tbsync@bulbashenko.dev",
+      "strict_min_version": "153.0",
+      "strict_max_version": "160.*"
+    }
+  },
+  "name": "OWA-4-TbSync",
+  "version": "0.1.0",
+  "author": "OWA-4-TbSync contributors",
+  "description": "Outlook on the web provider for TbSync: your Microsoft 365 contacts, calendar and organisation directory in Thunderbird, through your normal webmail sign-in. Works on tenants that block third-party apps.",
+  "icons": {
+    "32": "icons/owa-32.svg",
+    "64": "icons/owa-64.svg"
+  },
+  "permissions": [
+    "storage",
+    "addressBooks",
+    "webRequest",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://outlook.cloud.microsoft/*"
+  ],
+  "background": {
+    "type": "module",
+    "scripts": [
+      "background.mjs"
+    ]
+  },
+  "calendar_provider": {
+    "capabilities": {
+      "events": true,
+      "tasks": false,
+      "mutable": false,
+      "timezones": {
+        "floating": false,
+        "UTC": true
+      },
+      "attachments": false,
+      "priority": false,
+      "alarms": {
+        "count": 0
+      },
+      "requiresNetwork": true
+    }
+  },
+  "experiment_apis": {
+    "calendar_provider": {
+      "schema": "experiments/calendar/schema/calendar-provider.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "script": "experiments/calendar/parent/ext-calendar-provider.js",
+        "events": [
+          "startup"
+        ],
+        "paths": [
+          [
+            "calendar",
+            "provider"
+          ]
+        ]
+      }
+    },
+    "calendar_calendars": {
+      "schema": "experiments/calendar/schema/calendar-calendars.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "script": "experiments/calendar/parent/ext-calendar-calendars.js",
+        "paths": [
+          [
+            "calendar",
+            "calendars"
+          ]
+        ]
+      }
+    },
+    "calendar_items": {
+      "schema": "experiments/calendar/schema/calendar-items.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "script": "experiments/calendar/parent/ext-calendar-items.js",
+        "paths": [
+          [
+            "calendar",
+            "items"
+          ]
+        ]
+      }
+    },
+    "calendar_timezones": {
+      "schema": "experiments/calendar/schema/calendar-timezones.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "script": "experiments/calendar/parent/ext-calendar-timezones.js",
+        "paths": [
+          [
+            "calendar",
+            "timezones"
+          ]
+        ]
+      },
+      "child": {
+        "scopes": [
+          "addon_child"
+        ],
+        "script": "experiments/calendar/child/ext-calendar-timezones.js",
+        "paths": [
+          [
+            "calendar",
+            "timezones"
+          ]
+        ]
+      }
+    }
+  },
+  "web_accessible_resources": [
+    "icons/owa-32.svg",
+    "icons/owa-64.svg"
+  ]
+}
