@@ -4,7 +4,7 @@
     "gecko": {
       "id": "owa4tbsync@bulbashenko.dev",
       "strict_min_version": "153.0",
-      "strict_max_version": "160.*"
+      "strict_max_version": "161.*"
     }
   },
   "name": "OWA-4-TbSync",

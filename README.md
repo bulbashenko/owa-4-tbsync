@@ -41,7 +41,7 @@ button asks TbSync for a sync.
 
 ## Requirements
 
-- Thunderbird **153–160**, the same range as TbSync 5.3.x.
+- Thunderbird **153–161**. TbSync 5.3.9 itself declares 153–160; check that it is enabled on newer versions.
 - **TbSync 5.3.x**, speaking protocol version 3.
 
 ## Install (development)
