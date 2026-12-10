@@ -8,10 +8,10 @@ It signs in **the way you sign in to webmail**, so it works on tenants whose
 Conditional Access blocks third-party apps, ActiveSync or EWS OAuth. On those
 tenants other Exchange sync tools are turned away.
 
-> **Status: 0.1.0, early prototype.** The sync is **one-way and read-only**.
+> **Status: 0.1.0, first release.** The sync is **one-way and read-only**.
 > Changes on the server show up in Thunderbird. Nothing is written back yet.
-> Covered so far by unit tests and a stubbed end-to-end smoke test, **not yet
-> tested in a real Thunderbird against a real tenant.**
+> Tried in a real Thunderbird against a real Microsoft 365 tenant, besides the
+> unit tests and a stubbed end-to-end smoke test. Bug reports are welcome.
 
 ## When to use it, and when not
 
@@ -125,7 +125,7 @@ and disconnect.
 
 ## Roadmap
 
-- [ ] Test against a real tenant and harden from what it shows
+- [ ] Harden from what more tenants and users report
 - [ ] Two-way contacts (CreateItem / UpdateItem / DeleteItem on service.svc,
       tracked with TbSync's changelog)
 - [ ] Two-way calendar, answering invitations
