@@ -4,11 +4,11 @@
     "gecko": {
       "id": "owa4tbsync@bulbashenko.dev",
       "strict_min_version": "153.0",
-      "strict_max_version": "162.*"
+      "strict_max_version": "165.*"
     }
   },
   "name": "OWA-4-TbSync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "OWA-4-TbSync contributors",
   "description": "Outlook on the web provider for TbSync: your Microsoft 365 contacts, calendar and organisation directory in Thunderbird, through your normal webmail sign-in. Works on tenants that block third-party apps.",
   "icons": {

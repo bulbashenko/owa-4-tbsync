@@ -41,7 +41,7 @@ button asks TbSync for a sync.
 
 ## Requirements
 
-- Thunderbird **153–162**. The check is against the Gecko platform version (`platform.ini`), which can be one ahead of the version Thunderbird reports in its dialogs. TbSync 5.3.9 itself declares up to 160 and relies on the range addons.thunderbird.net gives it.
+- Thunderbird **153–165**. The check is against the Gecko platform version (`platform.ini`), which can be one ahead of the version Thunderbird reports in its dialogs. TbSync 5.3.9 itself declares up to 160 and relies on the range addons.thunderbird.net gives it.
 - **TbSync 5.3.x**, speaking protocol version 3.
 
 ## Install (development)
