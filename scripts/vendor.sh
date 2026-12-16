@@ -46,4 +46,4 @@ mkdir -p "$proto_dst"
 for f in "$proto_src"/*.mjs; do [[ "$f" == *.test.mjs ]] || cp "$f" "$proto_dst/"; done
 cp -r "$cal_src" "$cal_dst"
 echo "vendored from TbSync $(git -C "$tbsync" rev-parse HEAD 2>/dev/null || echo "$tbsync")"
-echo "Record that commit in src/VENDOR.md."
+echo "Put that commit in every source URL of src/VENDOR.md, then run npm test."

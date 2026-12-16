@@ -8,7 +8,7 @@
     }
   },
   "name": "OWA-4-TbSync",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "OWA-4-TbSync contributors",
   "description": "Outlook on the web provider for TbSync: your Microsoft 365 contacts, calendar and organisation directory in Thunderbird, through your normal webmail sign-in. Works on tenants that block third-party apps.",
   "icons": {

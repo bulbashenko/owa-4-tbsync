@@ -81,6 +81,8 @@ The provider calls Outlook on the web's own API, /owa/service.svc, with it:
 The token never leaves your computer. It is sent only to the Outlook on the
 web server that issued it, and is never stored in TbSync's account data.
 
+What the add-on reads, sends and stores is set out in [PRIVACY.md](PRIVACY.md).
+
 ## Layout
 
 | Path | Role |

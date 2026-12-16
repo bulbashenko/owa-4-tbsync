@@ -1,6 +1,6 @@
 {
   "name": "owa-4-tbsync",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Outlook on the web (OWA) provider for TbSync.",
   "type": "module",
